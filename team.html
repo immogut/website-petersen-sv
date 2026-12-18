@@ -3,32 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Das Team – Petersen Immobilienbewertung</title>
-<meta name="description" content="Guido Petersen – öffentlich bestellter und vereidigter Sachverständiger für die Bewertung von bebauten und unbebauten Grundstücken (IHK Rostock).">
+<title>Das Team – Petersen Immobilienbewertung Rostock</title>
+<meta name="description" content="Guido Petersen – öffentlich bestellter und vereidigter Sachverständiger für die Bewertung von bebauten und unbebauten Grundstücken (IHK Rostock), HypZert F, Sprengnetter Zert (AI), MRICS.">
+<link rel="canonical" href="https://www.petersen.immo/team.html">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" href="assets/logo.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "@id": "https://www.petersen.immo/team.html#guido-petersen",
+ "name": "Guido Petersen",
+ "jobTitle": "Öffentlich bestellter und vereidigter Sachverständiger für die Bewertung von bebauten und unbebauten Grundstücken",
+ "image": "https://www.petersen.immo/assets/guido-petersen.jpg",
+ "telephone": "+49 177 3824024",
+ "email": "g.petersen@petersen.immo",
+ "url": "https://www.petersen.immo/team.html",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Dalwitzhofer Weg 2",
+  "postalCode": "18055",
+  "addressLocality": "Rostock",
+  "addressRegion": "Mecklenburg-Vorpommern",
+  "addressCountry": "DE"
+ },
+ "worksFor": {
+  "@id": "https://www.petersen.immo/#buero"
+ },
+ "memberOf": {
+  "@type": "Organization",
+  "name": "Royal Institution of Chartered Surveyors (RICS)"
+ },
+ "hasCredential": [
+  {
+   "@type": "EducationalOccupationalCredential",
+   "credentialCategory": "Öffentliche Bestellung und Vereidigung",
+   "name": "Öffentlich bestellter und vereidigter Sachverständiger für die Bewertung von bebauten und unbebauten Grundstücken",
+   "recognizedBy": {
+    "@type": "Organization",
+    "name": "Industrie- und Handelskammer zu Rostock"
+   }
+  },
+  {
+   "@type": "EducationalOccupationalCredential",
+   "credentialCategory": "Zertifizierung",
+   "name": "Immobiliengutachter HypZert F",
+   "recognizedBy": {
+    "@type": "Organization",
+    "name": "HypZert GmbH"
+   }
+  },
+  {
+   "@type": "EducationalOccupationalCredential",
+   "credentialCategory": "Zertifizierung",
+   "name": "ZIS Sprengnetter Zert (AI)",
+   "recognizedBy": {
+    "@type": "Organization",
+    "name": "Sprengnetter Zertifizierung GmbH"
+   }
+  },
+  {
+   "@type": "EducationalOccupationalCredential",
+   "credentialCategory": "Mitgliedschaft",
+   "name": "Professional Member der RICS (MRICS)",
+   "recognizedBy": {
+    "@type": "Organization",
+    "name": "Royal Institution of Chartered Surveyors"
+   }
+  },
+  {
+   "@type": "EducationalOccupationalCredential",
+   "credentialCategory": "Abschluss",
+   "name": "Immobilienbetriebswirt (Diplom E.I.A.)"
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
 <header>
   <div class="wrap header-inner">
-    <a class="brand" href="index.html">
+    <a class="brand" href="./">
       <img src="assets/logo.png" alt="Petersen Logo">
       <span class="brand-text">
         <span class="brand-name">PETERSEN</span><br>
         <span class="brand-sub">Sachverständiger für Immobilienbewertung</span>
       </span>
     </a>
-    <button class="nav-toggle" aria-label="Menü" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
-    <nav id="nav">
+    <button class="nav-toggle" aria-label="Menü" aria-controls="nav" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.getElementById('nav').classList.toggle('open'))">☰</button>
+    <nav id="nav" aria-label="Hauptmenü">
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="team.html" class="active">Das Team</a></li>
+        <li><a href="./">Home</a></li>
+        <li><a href="./#leistungen">Leistungen</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="team.html" class="active" aria-current="page">Das Team</a></li>
         <li><a href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
   </div>
 </header>
+
 
 <div class="page-hero">
   <div class="wrap">
@@ -39,10 +114,10 @@
 
 <section>
   <div class="wrap">
-    <div class="person">
+    <div class="person" id="guido-petersen">
       <div class="photo"><img src="assets/guido-petersen.jpg" alt="Guido Petersen"></div>
       <div class="body">
-        <h3>Guido Petersen</h3>
+        <h2>Guido Petersen</h2>
         <p class="role">öffentlich bestellter und vereidigter Sachverständiger</p>
         <ul class="quali">
           <li>Immobilienbetriebswirt (Diplom E.I.A.)</li>
@@ -93,7 +168,7 @@
       <div class="memorial">
         <img src="assets/andre-mueller.jpg" alt="André Müller">
         <div>
-          <h4>In Erinnerung an André Müller &dagger;</h4>
+          <h2>In Erinnerung an André Müller &dagger;</h2>
           <p>langjähriger Kollege &amp; Freund.</p>
         </div>
       </div>
@@ -105,6 +180,12 @@
   <div class="footer-sky" aria-hidden="true"></div>
   <div class="wrap footer-inner">
     <span>© Petersen – Sachverständiger für Immobilienbewertung</span>
+    <nav class="footer-nav" aria-label="Fußzeile">
+      <a href="verkehrswertgutachten.html">Verkehrswertgutachten</a>
+      <a href="beleihungswert.html">Beleihungswert</a>
+      <a href="rechte-und-belastungen.html">Rechte &amp; Belastungen</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
     <span class="footer-links">
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html">Datenschutz</a>

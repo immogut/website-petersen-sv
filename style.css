@@ -512,3 +512,118 @@ footer a:hover { text-decoration: underline; }
 .page-hero h1 { font-size: clamp(1.6rem, 3.4vw, 2.4rem); }
 
 .page-hero p { color: rgba(255, 255, 255, .85); margin-top: 6px; max-width: 640px; }
+
+/* ---------- Audit 12/2026: Seitenränder auf schmalen Bildschirmen ---------- */
+.header-inner, .hero-inner, .footer-inner {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+@media (max-width: 480px) {
+  .hero .btn-ghost { margin-left: 0; margin-top: 12px; }
+}
+
+/* Überschriften-Hierarchie (h2 statt h3/h4, gleiche Optik) */
+.card h2 { font-size: 1.06rem; margin-bottom: 8px; color: var(--green-900); }
+.person h2 { font-size: 1.5rem; color: var(--green-900); }
+.memorial h2 { color: var(--green-900); font-size: 1.1rem; }
+
+/* Karten mit Link */
+.card .more { display: inline-block; margin-top: 12px; font-weight: 700; font-size: .92rem; text-decoration: none; }
+.card .more:hover { text-decoration: underline; }
+
+/* Footer-Navigation */
+.footer-nav { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: .88rem; }
+.footer-nav a { font-weight: 500; color: #cfe0d5; }
+
+/* Inhaltsseiten (Leistungen, FAQ) */
+.prose { max-width: 820px; }
+.prose h2 { margin: 40px 0 12px; font-size: 1.4rem; }
+.prose h2:first-child { margin-top: 0; }
+.prose h3 { margin: 22px 0 6px; font-size: 1.08rem; color: var(--green-900); }
+.prose p { margin: 10px 0; color: var(--ink-soft); }
+.prose ul, .prose ol { margin: 10px 0 10px 22px; color: var(--ink-soft); }
+.prose li { margin: 5px 0; }
+.prose strong { color: var(--ink); }
+
+.cta-box {
+  margin-top: 46px;
+  background: var(--green-50);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 28px 30px;
+}
+.cta-box h2 { margin: 0 0 8px; font-size: 1.3rem; }
+.cta-box p { color: var(--ink-soft); margin-bottom: 16px; }
+.cta-box .btn + .btn { margin-left: 10px; }
+.btn-outline { border: 1.5px solid var(--green-700); color: var(--green-800); background: #fff; }
+@media (max-width: 480px) { .cta-box .btn + .btn { margin-left: 0; margin-top: 10px; } }
+
+.related { margin-top: 30px; font-size: .95rem; color: var(--ink-soft); }
+.related a { font-weight: 600; }
+
+/* FAQ */
+.faq details {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 4px 22px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+.faq summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 16px 30px 16px 0;
+  font-weight: 700;
+  color: var(--green-900);
+  position: relative;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 12px;
+  font-size: 1.4rem;
+  color: var(--green-700);
+}
+.faq details[open] summary::after { content: "–"; }
+.faq details > div { padding: 0 0 16px; color: var(--ink-soft); }
+.faq details > div p { margin: 8px 0; }
+.faq details > div ul { margin: 8px 0 8px 22px; }
+
+/* Ablauf-Schritte */
+.steps { counter-reset: step; list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 14px; }
+.steps li {
+  counter-increment: step;
+  position: relative;
+  padding: 2px 0 2px 46px;
+  color: var(--ink-soft);
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--green-700);
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.steps b { color: var(--ink); }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.footer-nav a { padding: 0; border-radius: 0; background: none; color: #cfe0d5; font-size: .88rem; font-weight: 500; }
+.footer-nav a:hover { background: none; color: #fff; text-decoration: underline; }
